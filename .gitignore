@@ -1,0 +1,67 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Logs and caches
+*.log
+*.tmp
+*.cache/
+.cache/
+pytest_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Databases
+*.sqlite3
+*.db
+data.db
+
+# Tokens and secrets
+backend/tokens/*.pickle
+*.pickle
+*token*.json
+*token*.txt
+
+token_me.pickle
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE / editor
+.vscode/
+.idea/
